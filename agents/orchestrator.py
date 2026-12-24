@@ -83,7 +83,7 @@ class Orchestrator(BaseAgent):
             raw = self._intent_llm.generate(
                 load_prompt("intent", question=query), json_mode=True)
             return json.loads(raw.strip()).get("intent", "")
-        except Exception:                 # malformed output → keyword fallback
+        except Exception:  # noqa: BLE001 - malformed output → keyword fallback
             return ""
 
     @staticmethod

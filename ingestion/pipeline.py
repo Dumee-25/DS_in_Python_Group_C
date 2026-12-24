@@ -17,6 +17,7 @@ def _build_store() -> VectorStore:
         print("[pipeline] embedder: local (all-MiniLM-L6-v2)")
     else:
         from google import genai
+
         from rag.embeddings import GeminiEmbedder
         embedder = GeminiEmbedder(genai.Client(api_key=settings.gemini_api_key))
         print("[pipeline] embedder: gemini text-embedding-004")

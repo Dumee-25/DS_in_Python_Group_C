@@ -1,5 +1,6 @@
 import io
 
+
 def ocr_page_text(page) -> str:
     
     import pytesseract

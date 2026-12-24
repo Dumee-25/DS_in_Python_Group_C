@@ -4,7 +4,6 @@ from rag.hybrid import HybridRetriever
 from rag.store import VectorStore
 from shared.contracts import Chunk
 
-
 # chunking
 
 def test_section_chunker_preserves_citation_keys():

@@ -1,5 +1,3 @@
-<!-- TODO: drop in the architecture PNG (docs/architecture.png) and the video link before submission. -->
-
 # PDPA Agent: Multi-Agent RAG for Sri Lanka's Personal Data Protection Act
 
 A multi-agent retrieval-augmented system that answers questions about the
@@ -85,8 +83,6 @@ touches zero agents.
 
 ## Architecture
 
-<!-- TODO: embed the architecture diagram: ![architecture](docs/architecture.png) -->
-
 User question
 → **Orchestrator** (intent gate, bounded reflect-retry loop, max 2 retries)
 → **Retrieval Agent** (hybrid BM25 + vector, fused with RRF, intent-routed
@@ -162,10 +158,6 @@ main.py       CLI entry point
 | `shared/`, `agents/orchestrator*`, `app_context.py`, `telemetry/` | contracts, DI, agent loop | Gagani |
 | `llm/`, `agents/*_agent.py`, `api/static/` | LLM adapter + fallback, four specialist agents, web UI | Dumindu |
 | `evaluation/`, `api/`, `mcp_server/`, CI | metrics, runner, REST + MCP surfaces | Kaarthi |
-
-## Video
-
-<!-- TODO: unlisted YouTube link -->
 
 ## Ethics
 

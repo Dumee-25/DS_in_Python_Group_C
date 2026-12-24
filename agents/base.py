@@ -13,7 +13,7 @@ class BaseAgent(ContractBaseAgent):
         try:
             state = self._execute(state)
             status = "ok"
-        except Exception as e:                 # fail loud into the trace, not silently
+        except Exception as e:  # noqa: BLE001 - fail loud into the trace, not silently
             state.verdict, status = "abstain", f"error: {e}"
         state.trace.append({
             "agent": self.name,

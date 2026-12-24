@@ -29,7 +29,7 @@ class FallbackLLMClient(BaseLLMClient):
     def generate(self, prompt: str, system: str = "", json_mode: bool = False) -> str:
         try:
             return self._primary.generate(prompt, system, json_mode)
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 - any primary failure falls back
             logger.warning("Primary LLM failed (%s: %s) — switching to OpenRouter",
                            type(exc).__name__, exc)
             return self._openrouter(prompt, system, json_mode)
